@@ -8,7 +8,7 @@
 
 A modern, responsive, and performance-optimized personal portfolio web application designed to showcase software engineering projects, technical expertise, work experience, and educational background. 
 
-📍 **Live Website:** [simhadriportfoli.netlify.app](https://simhadriportfoli.netlify.app/)
+📍 **Live Website:** https://poolasimhadri.netlify.app/
 
 ---
 
